@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "bench-1",
+    "category": "System Design",
+    "language": "JavaScript",
+    "goal": "Task 1: System Design for a JavaScript project. Implement a production-grade solution for system design scenario 1.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-2",
+    "category": "Bug Fixing",
+    "language": "TypeScript",
+    "goal": "Task 2: Bug Fixing for a TypeScript project. Implement a production-grade solution for bug fixing scenario 2.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-3",
+    "category": "Optimization",
+    "language": "Rust",
+    "goal": "Task 3: Optimization for a Rust project. Implement a production-grade solution for optimization scenario 3.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-4",
+    "category": "Security Audit",
+    "language": "Go",
+    "goal": "Task 4: Security Audit for a Go project. Implement a production-grade solution for security audit scenario 4.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-5",
+    "category": "Documentation",
+    "language": "C++",
+    "goal": "Task 5: Documentation for a C++ project. Implement a production-grade solution for documentation scenario 5.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-6",
+    "category": "Refactoring",
+    "language": "Java",
+    "goal": "Task 6: Refactoring for a Java project. Implement a production-grade solution for refactoring scenario 6.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-7",
+    "category": "Database Schema Design",
+    "language": "Python",
+    "goal": "Task 7: Database Schema Design for a Python project. Implement a production-grade solution for database schema design scenario 7.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-8",
+    "category": "API Design",
+    "language": "JavaScript",
+    "goal": "Task 8: API Design for a JavaScript project. Implement a production-grade solution for api design scenario 8.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-9",
+    "category": "Testing",
+    "language": "TypeScript",
+    "goal": "Task 9: Testing for a TypeScript project. Implement a production-grade solution for testing scenario 9.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-10",
+    "category": "Algorithm Implementation",
+    "language": "Rust",
+    "goal": "Task 10: Algorithm Implementation for a Rust project. Implement a production-grade solution for algorithm implementation scenario 10.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-11",
+    "category": "System Design",
+    "language": "Go",
+    "goal": "Task 11: System Design for a Go project. Implement a production-grade solution for system design scenario 11.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-12",
+    "category": "Bug Fixing",
+    "language": "C++",
+    "goal": "Task 12: Bug Fixing for a C++ project. Implement a production-grade solution for bug fixing scenario 12.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-13",
+    "category": "Optimization",
+    "language": "Java",
+    "goal": "Task 13: Optimization for a Java project. Implement a production-grade solution for optimization scenario 13.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-14",
+    "category": "Security Audit",
+    "language": "Python",
+    "goal": "Task 14: Security Audit for a Python project. Implement a production-grade solution for security audit scenario 14.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-15",
+    "category": "Documentation",
+    "language": "JavaScript",
+    "goal": "Task 15: Documentation for a JavaScript project. Implement a production-grade solution for documentation scenario 15.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-16",
+    "category": "Refactoring",
+    "language": "TypeScript",
+    "goal": "Task 16: Refactoring for a TypeScript project. Implement a production-grade solution for refactoring scenario 16.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-17",
+    "category": "Database Schema Design",
+    "language": "Rust",
+    "goal": "Task 17: Database Schema Design for a Rust project. Implement a production-grade solution for database schema design scenario 17.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-18",
+    "category": "API Design",
+    "language": "Go",
+    "goal": "Task 18: API Design for a Go project. Implement a production-grade solution for api design scenario 18.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-19",
+    "category": "Testing",
+    "language": "C++",
+    "goal": "Task 19: Testing for a C++ project. Implement a production-grade solution for testing scenario 19.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-20",
+    "category": "Algorithm Implementation",
+    "language": "Java",
+    "goal": "Task 20: Algorithm Implementation for a Java project. Implement a production-grade solution for algorithm implementation scenario 20.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-21",
+    "category": "System Design",
+    "language": "Python",
+    "goal": "Task 21: System Design for a Python project. Implement a production-grade solution for system design scenario 21.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-22",
+    "category": "Bug Fixing",
+    "language": "JavaScript",
+    "goal": "Task 22: Bug Fixing for a JavaScript project. Implement a production-grade solution for bug fixing scenario 22.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-23",
+    "category": "Optimization",
+    "language": "TypeScript",
+    "goal": "Task 23: Optimization for a TypeScript project. Implement a production-grade solution for optimization scenario 23.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-24",
+    "category": "Security Audit",
+    "language": "Rust",
+    "goal": "Task 24: Security Audit for a Rust project. Implement a production-grade solution for security audit scenario 24.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-25",
+    "category": "Documentation",
+    "language": "Go",
+    "goal": "Task 25: Documentation for a Go project. Implement a production-grade solution for documentation scenario 25.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-26",
+    "category": "Refactoring",
+    "language": "C++",
+    "goal": "Task 26: Refactoring for a C++ project. Implement a production-grade solution for refactoring scenario 26.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-27",
+    "category": "Database Schema Design",
+    "language": "Java",
+    "goal": "Task 27: Database Schema Design for a Java project. Implement a production-grade solution for database schema design scenario 27.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-28",
+    "category": "API Design",
+    "language": "Python",
+    "goal": "Task 28: API Design for a Python project. Implement a production-grade solution for api design scenario 28.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-29",
+    "category": "Testing",
+    "language": "JavaScript",
+    "goal": "Task 29: Testing for a JavaScript project. Implement a production-grade solution for testing scenario 29.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-30",
+    "category": "Algorithm Implementation",
+    "language": "TypeScript",
+    "goal": "Task 30: Algorithm Implementation for a TypeScript project. Implement a production-grade solution for algorithm implementation scenario 30.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-31",
+    "category": "System Design",
+    "language": "Rust",
+    "goal": "Task 31: System Design for a Rust project. Implement a production-grade solution for system design scenario 31.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-32",
+    "category": "Bug Fixing",
+    "language": "Go",
+    "goal": "Task 32: Bug Fixing for a Go project. Implement a production-grade solution for bug fixing scenario 32.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-33",
+    "category": "Optimization",
+    "language": "C++",
+    "goal": "Task 33: Optimization for a C++ project. Implement a production-grade solution for optimization scenario 33.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-34",
+    "category": "Security Audit",
+    "language": "Java",
+    "goal": "Task 34: Security Audit for a Java project. Implement a production-grade solution for security audit scenario 34.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-35",
+    "category": "Documentation",
+    "language": "Python",
+    "goal": "Task 35: Documentation for a Python project. Implement a production-grade solution for documentation scenario 35.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-36",
+    "category": "Refactoring",
+    "language": "JavaScript",
+    "goal": "Task 36: Refactoring for a JavaScript project. Implement a production-grade solution for refactoring scenario 36.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-37",
+    "category": "Database Schema Design",
+    "language": "TypeScript",
+    "goal": "Task 37: Database Schema Design for a TypeScript project. Implement a production-grade solution for database schema design scenario 37.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-38",
+    "category": "API Design",
+    "language": "Rust",
+    "goal": "Task 38: API Design for a Rust project. Implement a production-grade solution for api design scenario 38.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-39",
+    "category": "Testing",
+    "language": "Go",
+    "goal": "Task 39: Testing for a Go project. Implement a production-grade solution for testing scenario 39.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-40",
+    "category": "Algorithm Implementation",
+    "language": "C++",
+    "goal": "Task 40: Algorithm Implementation for a C++ project. Implement a production-grade solution for algorithm implementation scenario 40.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-41",
+    "category": "System Design",
+    "language": "Java",
+    "goal": "Task 41: System Design for a Java project. Implement a production-grade solution for system design scenario 41.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-42",
+    "category": "Bug Fixing",
+    "language": "Python",
+    "goal": "Task 42: Bug Fixing for a Python project. Implement a production-grade solution for bug fixing scenario 42.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-43",
+    "category": "Optimization",
+    "language": "JavaScript",
+    "goal": "Task 43: Optimization for a JavaScript project. Implement a production-grade solution for optimization scenario 43.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-44",
+    "category": "Security Audit",
+    "language": "TypeScript",
+    "goal": "Task 44: Security Audit for a TypeScript project. Implement a production-grade solution for security audit scenario 44.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-45",
+    "category": "Documentation",
+    "language": "Rust",
+    "goal": "Task 45: Documentation for a Rust project. Implement a production-grade solution for documentation scenario 45.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-46",
+    "category": "Refactoring",
+    "language": "Go",
+    "goal": "Task 46: Refactoring for a Go project. Implement a production-grade solution for refactoring scenario 46.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-47",
+    "category": "Database Schema Design",
+    "language": "C++",
+    "goal": "Task 47: Database Schema Design for a C++ project. Implement a production-grade solution for database schema design scenario 47.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-48",
+    "category": "API Design",
+    "language": "Java",
+    "goal": "Task 48: API Design for a Java project. Implement a production-grade solution for api design scenario 48.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-49",
+    "category": "Testing",
+    "language": "Python",
+    "goal": "Task 49: Testing for a Python project. Implement a production-grade solution for testing scenario 49.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-50",
+    "category": "Algorithm Implementation",
+    "language": "JavaScript",
+    "goal": "Task 50: Algorithm Implementation for a JavaScript project. Implement a production-grade solution for algorithm implementation scenario 50.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-51",
+    "category": "System Design",
+    "language": "TypeScript",
+    "goal": "Task 51: System Design for a TypeScript project. Implement a production-grade solution for system design scenario 51.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-52",
+    "category": "Bug Fixing",
+    "language": "Rust",
+    "goal": "Task 52: Bug Fixing for a Rust project. Implement a production-grade solution for bug fixing scenario 52.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-53",
+    "category": "Optimization",
+    "language": "Go",
+    "goal": "Task 53: Optimization for a Go project. Implement a production-grade solution for optimization scenario 53.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-54",
+    "category": "Security Audit",
+    "language": "C++",
+    "goal": "Task 54: Security Audit for a C++ project. Implement a production-grade solution for security audit scenario 54.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-55",
+    "category": "Documentation",
+    "language": "Java",
+    "goal": "Task 55: Documentation for a Java project. Implement a production-grade solution for documentation scenario 55.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-56",
+    "category": "Refactoring",
+    "language": "Python",
+    "goal": "Task 56: Refactoring for a Python project. Implement a production-grade solution for refactoring scenario 56.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-57",
+    "category": "Database Schema Design",
+    "language": "JavaScript",
+    "goal": "Task 57: Database Schema Design for a JavaScript project. Implement a production-grade solution for database schema design scenario 57.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-58",
+    "category": "API Design",
+    "language": "TypeScript",
+    "goal": "Task 58: API Design for a TypeScript project. Implement a production-grade solution for api design scenario 58.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-59",
+    "category": "Testing",
+    "language": "Rust",
+    "goal": "Task 59: Testing for a Rust project. Implement a production-grade solution for testing scenario 59.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-60",
+    "category": "Algorithm Implementation",
+    "language": "Go",
+    "goal": "Task 60: Algorithm Implementation for a Go project. Implement a production-grade solution for algorithm implementation scenario 60.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-61",
+    "category": "System Design",
+    "language": "C++",
+    "goal": "Task 61: System Design for a C++ project. Implement a production-grade solution for system design scenario 61.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-62",
+    "category": "Bug Fixing",
+    "language": "Java",
+    "goal": "Task 62: Bug Fixing for a Java project. Implement a production-grade solution for bug fixing scenario 62.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-63",
+    "category": "Optimization",
+    "language": "Python",
+    "goal": "Task 63: Optimization for a Python project. Implement a production-grade solution for optimization scenario 63.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-64",
+    "category": "Security Audit",
+    "language": "JavaScript",
+    "goal": "Task 64: Security Audit for a JavaScript project. Implement a production-grade solution for security audit scenario 64.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-65",
+    "category": "Documentation",
+    "language": "TypeScript",
+    "goal": "Task 65: Documentation for a TypeScript project. Implement a production-grade solution for documentation scenario 65.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-66",
+    "category": "Refactoring",
+    "language": "Rust",
+    "goal": "Task 66: Refactoring for a Rust project. Implement a production-grade solution for refactoring scenario 66.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-67",
+    "category": "Database Schema Design",
+    "language": "Go",
+    "goal": "Task 67: Database Schema Design for a Go project. Implement a production-grade solution for database schema design scenario 67.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-68",
+    "category": "API Design",
+    "language": "C++",
+    "goal": "Task 68: API Design for a C++ project. Implement a production-grade solution for api design scenario 68.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-69",
+    "category": "Testing",
+    "language": "Java",
+    "goal": "Task 69: Testing for a Java project. Implement a production-grade solution for testing scenario 69.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-70",
+    "category": "Algorithm Implementation",
+    "language": "Python",
+    "goal": "Task 70: Algorithm Implementation for a Python project. Implement a production-grade solution for algorithm implementation scenario 70.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-71",
+    "category": "System Design",
+    "language": "JavaScript",
+    "goal": "Task 71: System Design for a JavaScript project. Implement a production-grade solution for system design scenario 71.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-72",
+    "category": "Bug Fixing",
+    "language": "TypeScript",
+    "goal": "Task 72: Bug Fixing for a TypeScript project. Implement a production-grade solution for bug fixing scenario 72.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-73",
+    "category": "Optimization",
+    "language": "Rust",
+    "goal": "Task 73: Optimization for a Rust project. Implement a production-grade solution for optimization scenario 73.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-74",
+    "category": "Security Audit",
+    "language": "Go",
+    "goal": "Task 74: Security Audit for a Go project. Implement a production-grade solution for security audit scenario 74.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-75",
+    "category": "Documentation",
+    "language": "C++",
+    "goal": "Task 75: Documentation for a C++ project. Implement a production-grade solution for documentation scenario 75.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-76",
+    "category": "Refactoring",
+    "language": "Java",
+    "goal": "Task 76: Refactoring for a Java project. Implement a production-grade solution for refactoring scenario 76.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-77",
+    "category": "Database Schema Design",
+    "language": "Python",
+    "goal": "Task 77: Database Schema Design for a Python project. Implement a production-grade solution for database schema design scenario 77.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-78",
+    "category": "API Design",
+    "language": "JavaScript",
+    "goal": "Task 78: API Design for a JavaScript project. Implement a production-grade solution for api design scenario 78.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-79",
+    "category": "Testing",
+    "language": "TypeScript",
+    "goal": "Task 79: Testing for a TypeScript project. Implement a production-grade solution for testing scenario 79.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-80",
+    "category": "Algorithm Implementation",
+    "language": "Rust",
+    "goal": "Task 80: Algorithm Implementation for a Rust project. Implement a production-grade solution for algorithm implementation scenario 80.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-81",
+    "category": "System Design",
+    "language": "Go",
+    "goal": "Task 81: System Design for a Go project. Implement a production-grade solution for system design scenario 81.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-82",
+    "category": "Bug Fixing",
+    "language": "C++",
+    "goal": "Task 82: Bug Fixing for a C++ project. Implement a production-grade solution for bug fixing scenario 82.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-83",
+    "category": "Optimization",
+    "language": "Java",
+    "goal": "Task 83: Optimization for a Java project. Implement a production-grade solution for optimization scenario 83.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-84",
+    "category": "Security Audit",
+    "language": "Python",
+    "goal": "Task 84: Security Audit for a Python project. Implement a production-grade solution for security audit scenario 84.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-85",
+    "category": "Documentation",
+    "language": "JavaScript",
+    "goal": "Task 85: Documentation for a JavaScript project. Implement a production-grade solution for documentation scenario 85.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-86",
+    "category": "Refactoring",
+    "language": "TypeScript",
+    "goal": "Task 86: Refactoring for a TypeScript project. Implement a production-grade solution for refactoring scenario 86.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-87",
+    "category": "Database Schema Design",
+    "language": "Rust",
+    "goal": "Task 87: Database Schema Design for a Rust project. Implement a production-grade solution for database schema design scenario 87.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-88",
+    "category": "API Design",
+    "language": "Go",
+    "goal": "Task 88: API Design for a Go project. Implement a production-grade solution for api design scenario 88.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-89",
+    "category": "Testing",
+    "language": "C++",
+    "goal": "Task 89: Testing for a C++ project. Implement a production-grade solution for testing scenario 89.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-90",
+    "category": "Algorithm Implementation",
+    "language": "Java",
+    "goal": "Task 90: Algorithm Implementation for a Java project. Implement a production-grade solution for algorithm implementation scenario 90.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-91",
+    "category": "System Design",
+    "language": "Python",
+    "goal": "Task 91: System Design for a Python project. Implement a production-grade solution for system design scenario 91.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-92",
+    "category": "Bug Fixing",
+    "language": "JavaScript",
+    "goal": "Task 92: Bug Fixing for a JavaScript project. Implement a production-grade solution for bug fixing scenario 92.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-93",
+    "category": "Optimization",
+    "language": "TypeScript",
+    "goal": "Task 93: Optimization for a TypeScript project. Implement a production-grade solution for optimization scenario 93.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-94",
+    "category": "Security Audit",
+    "language": "Rust",
+    "goal": "Task 94: Security Audit for a Rust project. Implement a production-grade solution for security audit scenario 94.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-95",
+    "category": "Documentation",
+    "language": "Go",
+    "goal": "Task 95: Documentation for a Go project. Implement a production-grade solution for documentation scenario 95.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-96",
+    "category": "Refactoring",
+    "language": "C++",
+    "goal": "Task 96: Refactoring for a C++ project. Implement a production-grade solution for refactoring scenario 96.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-97",
+    "category": "Database Schema Design",
+    "language": "Java",
+    "goal": "Task 97: Database Schema Design for a Java project. Implement a production-grade solution for database schema design scenario 97.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-98",
+    "category": "API Design",
+    "language": "Python",
+    "goal": "Task 98: API Design for a Python project. Implement a production-grade solution for api design scenario 98.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-99",
+    "category": "Testing",
+    "language": "JavaScript",
+    "goal": "Task 99: Testing for a JavaScript project. Implement a production-grade solution for testing scenario 99.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-100",
+    "category": "Algorithm Implementation",
+    "language": "TypeScript",
+    "goal": "Task 100: Algorithm Implementation for a TypeScript project. Implement a production-grade solution for algorithm implementation scenario 100.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-101",
+    "category": "System Design",
+    "language": "Rust",
+    "goal": "Task 101: System Design for a Rust project. Implement a production-grade solution for system design scenario 101.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-102",
+    "category": "Bug Fixing",
+    "language": "Go",
+    "goal": "Task 102: Bug Fixing for a Go project. Implement a production-grade solution for bug fixing scenario 102.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-103",
+    "category": "Optimization",
+    "language": "C++",
+    "goal": "Task 103: Optimization for a C++ project. Implement a production-grade solution for optimization scenario 103.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-104",
+    "category": "Security Audit",
+    "language": "Java",
+    "goal": "Task 104: Security Audit for a Java project. Implement a production-grade solution for security audit scenario 104.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-105",
+    "category": "Documentation",
+    "language": "Python",
+    "goal": "Task 105: Documentation for a Python project. Implement a production-grade solution for documentation scenario 105.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-106",
+    "category": "Refactoring",
+    "language": "JavaScript",
+    "goal": "Task 106: Refactoring for a JavaScript project. Implement a production-grade solution for refactoring scenario 106.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-107",
+    "category": "Database Schema Design",
+    "language": "TypeScript",
+    "goal": "Task 107: Database Schema Design for a TypeScript project. Implement a production-grade solution for database schema design scenario 107.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-108",
+    "category": "API Design",
+    "language": "Rust",
+    "goal": "Task 108: API Design for a Rust project. Implement a production-grade solution for api design scenario 108.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-109",
+    "category": "Testing",
+    "language": "Go",
+    "goal": "Task 109: Testing for a Go project. Implement a production-grade solution for testing scenario 109.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-110",
+    "category": "Algorithm Implementation",
+    "language": "C++",
+    "goal": "Task 110: Algorithm Implementation for a C++ project. Implement a production-grade solution for algorithm implementation scenario 110.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-111",
+    "category": "System Design",
+    "language": "Java",
+    "goal": "Task 111: System Design for a Java project. Implement a production-grade solution for system design scenario 111.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-112",
+    "category": "Bug Fixing",
+    "language": "Python",
+    "goal": "Task 112: Bug Fixing for a Python project. Implement a production-grade solution for bug fixing scenario 112.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-113",
+    "category": "Optimization",
+    "language": "JavaScript",
+    "goal": "Task 113: Optimization for a JavaScript project. Implement a production-grade solution for optimization scenario 113.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-114",
+    "category": "Security Audit",
+    "language": "TypeScript",
+    "goal": "Task 114: Security Audit for a TypeScript project. Implement a production-grade solution for security audit scenario 114.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-115",
+    "category": "Documentation",
+    "language": "Rust",
+    "goal": "Task 115: Documentation for a Rust project. Implement a production-grade solution for documentation scenario 115.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-116",
+    "category": "Refactoring",
+    "language": "Go",
+    "goal": "Task 116: Refactoring for a Go project. Implement a production-grade solution for refactoring scenario 116.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-117",
+    "category": "Database Schema Design",
+    "language": "C++",
+    "goal": "Task 117: Database Schema Design for a C++ project. Implement a production-grade solution for database schema design scenario 117.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-118",
+    "category": "API Design",
+    "language": "Java",
+    "goal": "Task 118: API Design for a Java project. Implement a production-grade solution for api design scenario 118.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-119",
+    "category": "Testing",
+    "language": "Python",
+    "goal": "Task 119: Testing for a Python project. Implement a production-grade solution for testing scenario 119.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-120",
+    "category": "Algorithm Implementation",
+    "language": "JavaScript",
+    "goal": "Task 120: Algorithm Implementation for a JavaScript project. Implement a production-grade solution for algorithm implementation scenario 120.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-121",
+    "category": "System Design",
+    "language": "TypeScript",
+    "goal": "Task 121: System Design for a TypeScript project. Implement a production-grade solution for system design scenario 121.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-122",
+    "category": "Bug Fixing",
+    "language": "Rust",
+    "goal": "Task 122: Bug Fixing for a Rust project. Implement a production-grade solution for bug fixing scenario 122.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-123",
+    "category": "Optimization",
+    "language": "Go",
+    "goal": "Task 123: Optimization for a Go project. Implement a production-grade solution for optimization scenario 123.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-124",
+    "category": "Security Audit",
+    "language": "C++",
+    "goal": "Task 124: Security Audit for a C++ project. Implement a production-grade solution for security audit scenario 124.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-125",
+    "category": "Documentation",
+    "language": "Java",
+    "goal": "Task 125: Documentation for a Java project. Implement a production-grade solution for documentation scenario 125.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-126",
+    "category": "Refactoring",
+    "language": "Python",
+    "goal": "Task 126: Refactoring for a Python project. Implement a production-grade solution for refactoring scenario 126.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-127",
+    "category": "Database Schema Design",
+    "language": "JavaScript",
+    "goal": "Task 127: Database Schema Design for a JavaScript project. Implement a production-grade solution for database schema design scenario 127.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-128",
+    "category": "API Design",
+    "language": "TypeScript",
+    "goal": "Task 128: API Design for a TypeScript project. Implement a production-grade solution for api design scenario 128.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-129",
+    "category": "Testing",
+    "language": "Rust",
+    "goal": "Task 129: Testing for a Rust project. Implement a production-grade solution for testing scenario 129.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-130",
+    "category": "Algorithm Implementation",
+    "language": "Go",
+    "goal": "Task 130: Algorithm Implementation for a Go project. Implement a production-grade solution for algorithm implementation scenario 130.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-131",
+    "category": "System Design",
+    "language": "C++",
+    "goal": "Task 131: System Design for a C++ project. Implement a production-grade solution for system design scenario 131.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-132",
+    "category": "Bug Fixing",
+    "language": "Java",
+    "goal": "Task 132: Bug Fixing for a Java project. Implement a production-grade solution for bug fixing scenario 132.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-133",
+    "category": "Optimization",
+    "language": "Python",
+    "goal": "Task 133: Optimization for a Python project. Implement a production-grade solution for optimization scenario 133.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-134",
+    "category": "Security Audit",
+    "language": "JavaScript",
+    "goal": "Task 134: Security Audit for a JavaScript project. Implement a production-grade solution for security audit scenario 134.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-135",
+    "category": "Documentation",
+    "language": "TypeScript",
+    "goal": "Task 135: Documentation for a TypeScript project. Implement a production-grade solution for documentation scenario 135.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-136",
+    "category": "Refactoring",
+    "language": "Rust",
+    "goal": "Task 136: Refactoring for a Rust project. Implement a production-grade solution for refactoring scenario 136.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-137",
+    "category": "Database Schema Design",
+    "language": "Go",
+    "goal": "Task 137: Database Schema Design for a Go project. Implement a production-grade solution for database schema design scenario 137.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-138",
+    "category": "API Design",
+    "language": "C++",
+    "goal": "Task 138: API Design for a C++ project. Implement a production-grade solution for api design scenario 138.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-139",
+    "category": "Testing",
+    "language": "Java",
+    "goal": "Task 139: Testing for a Java project. Implement a production-grade solution for testing scenario 139.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-140",
+    "category": "Algorithm Implementation",
+    "language": "Python",
+    "goal": "Task 140: Algorithm Implementation for a Python project. Implement a production-grade solution for algorithm implementation scenario 140.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-141",
+    "category": "System Design",
+    "language": "JavaScript",
+    "goal": "Task 141: System Design for a JavaScript project. Implement a production-grade solution for system design scenario 141.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-142",
+    "category": "Bug Fixing",
+    "language": "TypeScript",
+    "goal": "Task 142: Bug Fixing for a TypeScript project. Implement a production-grade solution for bug fixing scenario 142.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-143",
+    "category": "Optimization",
+    "language": "Rust",
+    "goal": "Task 143: Optimization for a Rust project. Implement a production-grade solution for optimization scenario 143.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-144",
+    "category": "Security Audit",
+    "language": "Go",
+    "goal": "Task 144: Security Audit for a Go project. Implement a production-grade solution for security audit scenario 144.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-145",
+    "category": "Documentation",
+    "language": "C++",
+    "goal": "Task 145: Documentation for a C++ project. Implement a production-grade solution for documentation scenario 145.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-146",
+    "category": "Refactoring",
+    "language": "Java",
+    "goal": "Task 146: Refactoring for a Java project. Implement a production-grade solution for refactoring scenario 146.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-147",
+    "category": "Database Schema Design",
+    "language": "Python",
+    "goal": "Task 147: Database Schema Design for a Python project. Implement a production-grade solution for database schema design scenario 147.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-148",
+    "category": "API Design",
+    "language": "JavaScript",
+    "goal": "Task 148: API Design for a JavaScript project. Implement a production-grade solution for api design scenario 148.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-149",
+    "category": "Testing",
+    "language": "TypeScript",
+    "goal": "Task 149: Testing for a TypeScript project. Implement a production-grade solution for testing scenario 149.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-150",
+    "category": "Algorithm Implementation",
+    "language": "Rust",
+    "goal": "Task 150: Algorithm Implementation for a Rust project. Implement a production-grade solution for algorithm implementation scenario 150.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-151",
+    "category": "System Design",
+    "language": "Go",
+    "goal": "Task 151: System Design for a Go project. Implement a production-grade solution for system design scenario 151.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-152",
+    "category": "Bug Fixing",
+    "language": "C++",
+    "goal": "Task 152: Bug Fixing for a C++ project. Implement a production-grade solution for bug fixing scenario 152.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-153",
+    "category": "Optimization",
+    "language": "Java",
+    "goal": "Task 153: Optimization for a Java project. Implement a production-grade solution for optimization scenario 153.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-154",
+    "category": "Security Audit",
+    "language": "Python",
+    "goal": "Task 154: Security Audit for a Python project. Implement a production-grade solution for security audit scenario 154.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-155",
+    "category": "Documentation",
+    "language": "JavaScript",
+    "goal": "Task 155: Documentation for a JavaScript project. Implement a production-grade solution for documentation scenario 155.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-156",
+    "category": "Refactoring",
+    "language": "TypeScript",
+    "goal": "Task 156: Refactoring for a TypeScript project. Implement a production-grade solution for refactoring scenario 156.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-157",
+    "category": "Database Schema Design",
+    "language": "Rust",
+    "goal": "Task 157: Database Schema Design for a Rust project. Implement a production-grade solution for database schema design scenario 157.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-158",
+    "category": "API Design",
+    "language": "Go",
+    "goal": "Task 158: API Design for a Go project. Implement a production-grade solution for api design scenario 158.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-159",
+    "category": "Testing",
+    "language": "C++",
+    "goal": "Task 159: Testing for a C++ project. Implement a production-grade solution for testing scenario 159.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-160",
+    "category": "Algorithm Implementation",
+    "language": "Java",
+    "goal": "Task 160: Algorithm Implementation for a Java project. Implement a production-grade solution for algorithm implementation scenario 160.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-161",
+    "category": "System Design",
+    "language": "Python",
+    "goal": "Task 161: System Design for a Python project. Implement a production-grade solution for system design scenario 161.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-162",
+    "category": "Bug Fixing",
+    "language": "JavaScript",
+    "goal": "Task 162: Bug Fixing for a JavaScript project. Implement a production-grade solution for bug fixing scenario 162.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-163",
+    "category": "Optimization",
+    "language": "TypeScript",
+    "goal": "Task 163: Optimization for a TypeScript project. Implement a production-grade solution for optimization scenario 163.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-164",
+    "category": "Security Audit",
+    "language": "Rust",
+    "goal": "Task 164: Security Audit for a Rust project. Implement a production-grade solution for security audit scenario 164.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-165",
+    "category": "Documentation",
+    "language": "Go",
+    "goal": "Task 165: Documentation for a Go project. Implement a production-grade solution for documentation scenario 165.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-166",
+    "category": "Refactoring",
+    "language": "C++",
+    "goal": "Task 166: Refactoring for a C++ project. Implement a production-grade solution for refactoring scenario 166.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-167",
+    "category": "Database Schema Design",
+    "language": "Java",
+    "goal": "Task 167: Database Schema Design for a Java project. Implement a production-grade solution for database schema design scenario 167.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-168",
+    "category": "API Design",
+    "language": "Python",
+    "goal": "Task 168: API Design for a Python project. Implement a production-grade solution for api design scenario 168.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-169",
+    "category": "Testing",
+    "language": "JavaScript",
+    "goal": "Task 169: Testing for a JavaScript project. Implement a production-grade solution for testing scenario 169.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-170",
+    "category": "Algorithm Implementation",
+    "language": "TypeScript",
+    "goal": "Task 170: Algorithm Implementation for a TypeScript project. Implement a production-grade solution for algorithm implementation scenario 170.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-171",
+    "category": "System Design",
+    "language": "Rust",
+    "goal": "Task 171: System Design for a Rust project. Implement a production-grade solution for system design scenario 171.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-172",
+    "category": "Bug Fixing",
+    "language": "Go",
+    "goal": "Task 172: Bug Fixing for a Go project. Implement a production-grade solution for bug fixing scenario 172.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-173",
+    "category": "Optimization",
+    "language": "C++",
+    "goal": "Task 173: Optimization for a C++ project. Implement a production-grade solution for optimization scenario 173.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-174",
+    "category": "Security Audit",
+    "language": "Java",
+    "goal": "Task 174: Security Audit for a Java project. Implement a production-grade solution for security audit scenario 174.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-175",
+    "category": "Documentation",
+    "language": "Python",
+    "goal": "Task 175: Documentation for a Python project. Implement a production-grade solution for documentation scenario 175.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-176",
+    "category": "Refactoring",
+    "language": "JavaScript",
+    "goal": "Task 176: Refactoring for a JavaScript project. Implement a production-grade solution for refactoring scenario 176.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-177",
+    "category": "Database Schema Design",
+    "language": "TypeScript",
+    "goal": "Task 177: Database Schema Design for a TypeScript project. Implement a production-grade solution for database schema design scenario 177.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-178",
+    "category": "API Design",
+    "language": "Rust",
+    "goal": "Task 178: API Design for a Rust project. Implement a production-grade solution for api design scenario 178.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-179",
+    "category": "Testing",
+    "language": "Go",
+    "goal": "Task 179: Testing for a Go project. Implement a production-grade solution for testing scenario 179.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-180",
+    "category": "Algorithm Implementation",
+    "language": "C++",
+    "goal": "Task 180: Algorithm Implementation for a C++ project. Implement a production-grade solution for algorithm implementation scenario 180.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-181",
+    "category": "System Design",
+    "language": "Java",
+    "goal": "Task 181: System Design for a Java project. Implement a production-grade solution for system design scenario 181.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-182",
+    "category": "Bug Fixing",
+    "language": "Python",
+    "goal": "Task 182: Bug Fixing for a Python project. Implement a production-grade solution for bug fixing scenario 182.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-183",
+    "category": "Optimization",
+    "language": "JavaScript",
+    "goal": "Task 183: Optimization for a JavaScript project. Implement a production-grade solution for optimization scenario 183.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-184",
+    "category": "Security Audit",
+    "language": "TypeScript",
+    "goal": "Task 184: Security Audit for a TypeScript project. Implement a production-grade solution for security audit scenario 184.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-185",
+    "category": "Documentation",
+    "language": "Rust",
+    "goal": "Task 185: Documentation for a Rust project. Implement a production-grade solution for documentation scenario 185.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-186",
+    "category": "Refactoring",
+    "language": "Go",
+    "goal": "Task 186: Refactoring for a Go project. Implement a production-grade solution for refactoring scenario 186.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-187",
+    "category": "Database Schema Design",
+    "language": "C++",
+    "goal": "Task 187: Database Schema Design for a C++ project. Implement a production-grade solution for database schema design scenario 187.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-188",
+    "category": "API Design",
+    "language": "Java",
+    "goal": "Task 188: API Design for a Java project. Implement a production-grade solution for api design scenario 188.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-189",
+    "category": "Testing",
+    "language": "Python",
+    "goal": "Task 189: Testing for a Python project. Implement a production-grade solution for testing scenario 189.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-190",
+    "category": "Algorithm Implementation",
+    "language": "JavaScript",
+    "goal": "Task 190: Algorithm Implementation for a JavaScript project. Implement a production-grade solution for algorithm implementation scenario 190.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-191",
+    "category": "System Design",
+    "language": "TypeScript",
+    "goal": "Task 191: System Design for a TypeScript project. Implement a production-grade solution for system design scenario 191.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-192",
+    "category": "Bug Fixing",
+    "language": "Rust",
+    "goal": "Task 192: Bug Fixing for a Rust project. Implement a production-grade solution for bug fixing scenario 192.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-193",
+    "category": "Optimization",
+    "language": "Go",
+    "goal": "Task 193: Optimization for a Go project. Implement a production-grade solution for optimization scenario 193.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-194",
+    "category": "Security Audit",
+    "language": "C++",
+    "goal": "Task 194: Security Audit for a C++ project. Implement a production-grade solution for security audit scenario 194.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-195",
+    "category": "Documentation",
+    "language": "Java",
+    "goal": "Task 195: Documentation for a Java project. Implement a production-grade solution for documentation scenario 195.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-196",
+    "category": "Refactoring",
+    "language": "Python",
+    "goal": "Task 196: Refactoring for a Python project. Implement a production-grade solution for refactoring scenario 196.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-197",
+    "category": "Database Schema Design",
+    "language": "JavaScript",
+    "goal": "Task 197: Database Schema Design for a JavaScript project. Implement a production-grade solution for database schema design scenario 197.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-198",
+    "category": "API Design",
+    "language": "TypeScript",
+    "goal": "Task 198: API Design for a TypeScript project. Implement a production-grade solution for api design scenario 198.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-199",
+    "category": "Testing",
+    "language": "Rust",
+    "goal": "Task 199: Testing for a Rust project. Implement a production-grade solution for testing scenario 199.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-200",
+    "category": "Algorithm Implementation",
+    "language": "Go",
+    "goal": "Task 200: Algorithm Implementation for a Go project. Implement a production-grade solution for algorithm implementation scenario 200.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-201",
+    "category": "System Design",
+    "language": "C++",
+    "goal": "Task 201: System Design for a C++ project. Implement a production-grade solution for system design scenario 201.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-202",
+    "category": "Bug Fixing",
+    "language": "Java",
+    "goal": "Task 202: Bug Fixing for a Java project. Implement a production-grade solution for bug fixing scenario 202.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-203",
+    "category": "Optimization",
+    "language": "Python",
+    "goal": "Task 203: Optimization for a Python project. Implement a production-grade solution for optimization scenario 203.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-204",
+    "category": "Security Audit",
+    "language": "JavaScript",
+    "goal": "Task 204: Security Audit for a JavaScript project. Implement a production-grade solution for security audit scenario 204.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-205",
+    "category": "Documentation",
+    "language": "TypeScript",
+    "goal": "Task 205: Documentation for a TypeScript project. Implement a production-grade solution for documentation scenario 205.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-206",
+    "category": "Refactoring",
+    "language": "Rust",
+    "goal": "Task 206: Refactoring for a Rust project. Implement a production-grade solution for refactoring scenario 206.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-207",
+    "category": "Database Schema Design",
+    "language": "Go",
+    "goal": "Task 207: Database Schema Design for a Go project. Implement a production-grade solution for database schema design scenario 207.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-208",
+    "category": "API Design",
+    "language": "C++",
+    "goal": "Task 208: API Design for a C++ project. Implement a production-grade solution for api design scenario 208.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-209",
+    "category": "Testing",
+    "language": "Java",
+    "goal": "Task 209: Testing for a Java project. Implement a production-grade solution for testing scenario 209.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-210",
+    "category": "Algorithm Implementation",
+    "language": "Python",
+    "goal": "Task 210: Algorithm Implementation for a Python project. Implement a production-grade solution for algorithm implementation scenario 210.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-211",
+    "category": "System Design",
+    "language": "JavaScript",
+    "goal": "Task 211: System Design for a JavaScript project. Implement a production-grade solution for system design scenario 211.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-212",
+    "category": "Bug Fixing",
+    "language": "TypeScript",
+    "goal": "Task 212: Bug Fixing for a TypeScript project. Implement a production-grade solution for bug fixing scenario 212.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-213",
+    "category": "Optimization",
+    "language": "Rust",
+    "goal": "Task 213: Optimization for a Rust project. Implement a production-grade solution for optimization scenario 213.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-214",
+    "category": "Security Audit",
+    "language": "Go",
+    "goal": "Task 214: Security Audit for a Go project. Implement a production-grade solution for security audit scenario 214.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-215",
+    "category": "Documentation",
+    "language": "C++",
+    "goal": "Task 215: Documentation for a C++ project. Implement a production-grade solution for documentation scenario 215.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-216",
+    "category": "Refactoring",
+    "language": "Java",
+    "goal": "Task 216: Refactoring for a Java project. Implement a production-grade solution for refactoring scenario 216.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-217",
+    "category": "Database Schema Design",
+    "language": "Python",
+    "goal": "Task 217: Database Schema Design for a Python project. Implement a production-grade solution for database schema design scenario 217.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-218",
+    "category": "API Design",
+    "language": "JavaScript",
+    "goal": "Task 218: API Design for a JavaScript project. Implement a production-grade solution for api design scenario 218.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-219",
+    "category": "Testing",
+    "language": "TypeScript",
+    "goal": "Task 219: Testing for a TypeScript project. Implement a production-grade solution for testing scenario 219.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-220",
+    "category": "Algorithm Implementation",
+    "language": "Rust",
+    "goal": "Task 220: Algorithm Implementation for a Rust project. Implement a production-grade solution for algorithm implementation scenario 220.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-221",
+    "category": "System Design",
+    "language": "Go",
+    "goal": "Task 221: System Design for a Go project. Implement a production-grade solution for system design scenario 221.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-222",
+    "category": "Bug Fixing",
+    "language": "C++",
+    "goal": "Task 222: Bug Fixing for a C++ project. Implement a production-grade solution for bug fixing scenario 222.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-223",
+    "category": "Optimization",
+    "language": "Java",
+    "goal": "Task 223: Optimization for a Java project. Implement a production-grade solution for optimization scenario 223.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-224",
+    "category": "Security Audit",
+    "language": "Python",
+    "goal": "Task 224: Security Audit for a Python project. Implement a production-grade solution for security audit scenario 224.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-225",
+    "category": "Documentation",
+    "language": "JavaScript",
+    "goal": "Task 225: Documentation for a JavaScript project. Implement a production-grade solution for documentation scenario 225.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-226",
+    "category": "Refactoring",
+    "language": "TypeScript",
+    "goal": "Task 226: Refactoring for a TypeScript project. Implement a production-grade solution for refactoring scenario 226.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-227",
+    "category": "Database Schema Design",
+    "language": "Rust",
+    "goal": "Task 227: Database Schema Design for a Rust project. Implement a production-grade solution for database schema design scenario 227.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-228",
+    "category": "API Design",
+    "language": "Go",
+    "goal": "Task 228: API Design for a Go project. Implement a production-grade solution for api design scenario 228.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-229",
+    "category": "Testing",
+    "language": "C++",
+    "goal": "Task 229: Testing for a C++ project. Implement a production-grade solution for testing scenario 229.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-230",
+    "category": "Algorithm Implementation",
+    "language": "Java",
+    "goal": "Task 230: Algorithm Implementation for a Java project. Implement a production-grade solution for algorithm implementation scenario 230.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-231",
+    "category": "System Design",
+    "language": "Python",
+    "goal": "Task 231: System Design for a Python project. Implement a production-grade solution for system design scenario 231.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-232",
+    "category": "Bug Fixing",
+    "language": "JavaScript",
+    "goal": "Task 232: Bug Fixing for a JavaScript project. Implement a production-grade solution for bug fixing scenario 232.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-233",
+    "category": "Optimization",
+    "language": "TypeScript",
+    "goal": "Task 233: Optimization for a TypeScript project. Implement a production-grade solution for optimization scenario 233.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-234",
+    "category": "Security Audit",
+    "language": "Rust",
+    "goal": "Task 234: Security Audit for a Rust project. Implement a production-grade solution for security audit scenario 234.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-235",
+    "category": "Documentation",
+    "language": "Go",
+    "goal": "Task 235: Documentation for a Go project. Implement a production-grade solution for documentation scenario 235.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-236",
+    "category": "Refactoring",
+    "language": "C++",
+    "goal": "Task 236: Refactoring for a C++ project. Implement a production-grade solution for refactoring scenario 236.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-237",
+    "category": "Database Schema Design",
+    "language": "Java",
+    "goal": "Task 237: Database Schema Design for a Java project. Implement a production-grade solution for database schema design scenario 237.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-238",
+    "category": "API Design",
+    "language": "Python",
+    "goal": "Task 238: API Design for a Python project. Implement a production-grade solution for api design scenario 238.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-239",
+    "category": "Testing",
+    "language": "JavaScript",
+    "goal": "Task 239: Testing for a JavaScript project. Implement a production-grade solution for testing scenario 239.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-240",
+    "category": "Algorithm Implementation",
+    "language": "TypeScript",
+    "goal": "Task 240: Algorithm Implementation for a TypeScript project. Implement a production-grade solution for algorithm implementation scenario 240.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-241",
+    "category": "System Design",
+    "language": "Rust",
+    "goal": "Task 241: System Design for a Rust project. Implement a production-grade solution for system design scenario 241.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-242",
+    "category": "Bug Fixing",
+    "language": "Go",
+    "goal": "Task 242: Bug Fixing for a Go project. Implement a production-grade solution for bug fixing scenario 242.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-243",
+    "category": "Optimization",
+    "language": "C++",
+    "goal": "Task 243: Optimization for a C++ project. Implement a production-grade solution for optimization scenario 243.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-244",
+    "category": "Security Audit",
+    "language": "Java",
+    "goal": "Task 244: Security Audit for a Java project. Implement a production-grade solution for security audit scenario 244.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-245",
+    "category": "Documentation",
+    "language": "Python",
+    "goal": "Task 245: Documentation for a Python project. Implement a production-grade solution for documentation scenario 245.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-246",
+    "category": "Refactoring",
+    "language": "JavaScript",
+    "goal": "Task 246: Refactoring for a JavaScript project. Implement a production-grade solution for refactoring scenario 246.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-247",
+    "category": "Database Schema Design",
+    "language": "TypeScript",
+    "goal": "Task 247: Database Schema Design for a TypeScript project. Implement a production-grade solution for database schema design scenario 247.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-248",
+    "category": "API Design",
+    "language": "Rust",
+    "goal": "Task 248: API Design for a Rust project. Implement a production-grade solution for api design scenario 248.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-249",
+    "category": "Testing",
+    "language": "Go",
+    "goal": "Task 249: Testing for a Go project. Implement a production-grade solution for testing scenario 249.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-250",
+    "category": "Algorithm Implementation",
+    "language": "C++",
+    "goal": "Task 250: Algorithm Implementation for a C++ project. Implement a production-grade solution for algorithm implementation scenario 250.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-251",
+    "category": "System Design",
+    "language": "Java",
+    "goal": "Task 251: System Design for a Java project. Implement a production-grade solution for system design scenario 251.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-252",
+    "category": "Bug Fixing",
+    "language": "Python",
+    "goal": "Task 252: Bug Fixing for a Python project. Implement a production-grade solution for bug fixing scenario 252.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-253",
+    "category": "Optimization",
+    "language": "JavaScript",
+    "goal": "Task 253: Optimization for a JavaScript project. Implement a production-grade solution for optimization scenario 253.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-254",
+    "category": "Security Audit",
+    "language": "TypeScript",
+    "goal": "Task 254: Security Audit for a TypeScript project. Implement a production-grade solution for security audit scenario 254.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-255",
+    "category": "Documentation",
+    "language": "Rust",
+    "goal": "Task 255: Documentation for a Rust project. Implement a production-grade solution for documentation scenario 255.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-256",
+    "category": "Refactoring",
+    "language": "Go",
+    "goal": "Task 256: Refactoring for a Go project. Implement a production-grade solution for refactoring scenario 256.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-257",
+    "category": "Database Schema Design",
+    "language": "C++",
+    "goal": "Task 257: Database Schema Design for a C++ project. Implement a production-grade solution for database schema design scenario 257.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-258",
+    "category": "API Design",
+    "language": "Java",
+    "goal": "Task 258: API Design for a Java project. Implement a production-grade solution for api design scenario 258.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-259",
+    "category": "Testing",
+    "language": "Python",
+    "goal": "Task 259: Testing for a Python project. Implement a production-grade solution for testing scenario 259.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-260",
+    "category": "Algorithm Implementation",
+    "language": "JavaScript",
+    "goal": "Task 260: Algorithm Implementation for a JavaScript project. Implement a production-grade solution for algorithm implementation scenario 260.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-261",
+    "category": "System Design",
+    "language": "TypeScript",
+    "goal": "Task 261: System Design for a TypeScript project. Implement a production-grade solution for system design scenario 261.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-262",
+    "category": "Bug Fixing",
+    "language": "Rust",
+    "goal": "Task 262: Bug Fixing for a Rust project. Implement a production-grade solution for bug fixing scenario 262.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-263",
+    "category": "Optimization",
+    "language": "Go",
+    "goal": "Task 263: Optimization for a Go project. Implement a production-grade solution for optimization scenario 263.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-264",
+    "category": "Security Audit",
+    "language": "C++",
+    "goal": "Task 264: Security Audit for a C++ project. Implement a production-grade solution for security audit scenario 264.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-265",
+    "category": "Documentation",
+    "language": "Java",
+    "goal": "Task 265: Documentation for a Java project. Implement a production-grade solution for documentation scenario 265.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-266",
+    "category": "Refactoring",
+    "language": "Python",
+    "goal": "Task 266: Refactoring for a Python project. Implement a production-grade solution for refactoring scenario 266.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-267",
+    "category": "Database Schema Design",
+    "language": "JavaScript",
+    "goal": "Task 267: Database Schema Design for a JavaScript project. Implement a production-grade solution for database schema design scenario 267.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-268",
+    "category": "API Design",
+    "language": "TypeScript",
+    "goal": "Task 268: API Design for a TypeScript project. Implement a production-grade solution for api design scenario 268.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-269",
+    "category": "Testing",
+    "language": "Rust",
+    "goal": "Task 269: Testing for a Rust project. Implement a production-grade solution for testing scenario 269.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-270",
+    "category": "Algorithm Implementation",
+    "language": "Go",
+    "goal": "Task 270: Algorithm Implementation for a Go project. Implement a production-grade solution for algorithm implementation scenario 270.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-271",
+    "category": "System Design",
+    "language": "C++",
+    "goal": "Task 271: System Design for a C++ project. Implement a production-grade solution for system design scenario 271.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-272",
+    "category": "Bug Fixing",
+    "language": "Java",
+    "goal": "Task 272: Bug Fixing for a Java project. Implement a production-grade solution for bug fixing scenario 272.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-273",
+    "category": "Optimization",
+    "language": "Python",
+    "goal": "Task 273: Optimization for a Python project. Implement a production-grade solution for optimization scenario 273.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-274",
+    "category": "Security Audit",
+    "language": "JavaScript",
+    "goal": "Task 274: Security Audit for a JavaScript project. Implement a production-grade solution for security audit scenario 274.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-275",
+    "category": "Documentation",
+    "language": "TypeScript",
+    "goal": "Task 275: Documentation for a TypeScript project. Implement a production-grade solution for documentation scenario 275.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-276",
+    "category": "Refactoring",
+    "language": "Rust",
+    "goal": "Task 276: Refactoring for a Rust project. Implement a production-grade solution for refactoring scenario 276.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-277",
+    "category": "Database Schema Design",
+    "language": "Go",
+    "goal": "Task 277: Database Schema Design for a Go project. Implement a production-grade solution for database schema design scenario 277.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-278",
+    "category": "API Design",
+    "language": "C++",
+    "goal": "Task 278: API Design for a C++ project. Implement a production-grade solution for api design scenario 278.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-279",
+    "category": "Testing",
+    "language": "Java",
+    "goal": "Task 279: Testing for a Java project. Implement a production-grade solution for testing scenario 279.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-280",
+    "category": "Algorithm Implementation",
+    "language": "Python",
+    "goal": "Task 280: Algorithm Implementation for a Python project. Implement a production-grade solution for algorithm implementation scenario 280.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-281",
+    "category": "System Design",
+    "language": "JavaScript",
+    "goal": "Task 281: System Design for a JavaScript project. Implement a production-grade solution for system design scenario 281.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-282",
+    "category": "Bug Fixing",
+    "language": "TypeScript",
+    "goal": "Task 282: Bug Fixing for a TypeScript project. Implement a production-grade solution for bug fixing scenario 282.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-283",
+    "category": "Optimization",
+    "language": "Rust",
+    "goal": "Task 283: Optimization for a Rust project. Implement a production-grade solution for optimization scenario 283.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-284",
+    "category": "Security Audit",
+    "language": "Go",
+    "goal": "Task 284: Security Audit for a Go project. Implement a production-grade solution for security audit scenario 284.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-285",
+    "category": "Documentation",
+    "language": "C++",
+    "goal": "Task 285: Documentation for a C++ project. Implement a production-grade solution for documentation scenario 285.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-286",
+    "category": "Refactoring",
+    "language": "Java",
+    "goal": "Task 286: Refactoring for a Java project. Implement a production-grade solution for refactoring scenario 286.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-287",
+    "category": "Database Schema Design",
+    "language": "Python",
+    "goal": "Task 287: Database Schema Design for a Python project. Implement a production-grade solution for database schema design scenario 287.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-288",
+    "category": "API Design",
+    "language": "JavaScript",
+    "goal": "Task 288: API Design for a JavaScript project. Implement a production-grade solution for api design scenario 288.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-289",
+    "category": "Testing",
+    "language": "TypeScript",
+    "goal": "Task 289: Testing for a TypeScript project. Implement a production-grade solution for testing scenario 289.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-290",
+    "category": "Algorithm Implementation",
+    "language": "Rust",
+    "goal": "Task 290: Algorithm Implementation for a Rust project. Implement a production-grade solution for algorithm implementation scenario 290.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-291",
+    "category": "System Design",
+    "language": "Go",
+    "goal": "Task 291: System Design for a Go project. Implement a production-grade solution for system design scenario 291.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-292",
+    "category": "Bug Fixing",
+    "language": "C++",
+    "goal": "Task 292: Bug Fixing for a C++ project. Implement a production-grade solution for bug fixing scenario 292.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-293",
+    "category": "Optimization",
+    "language": "Java",
+    "goal": "Task 293: Optimization for a Java project. Implement a production-grade solution for optimization scenario 293.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-294",
+    "category": "Security Audit",
+    "language": "Python",
+    "goal": "Task 294: Security Audit for a Python project. Implement a production-grade solution for security audit scenario 294.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-295",
+    "category": "Documentation",
+    "language": "JavaScript",
+    "goal": "Task 295: Documentation for a JavaScript project. Implement a production-grade solution for documentation scenario 295.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-296",
+    "category": "Refactoring",
+    "language": "TypeScript",
+    "goal": "Task 296: Refactoring for a TypeScript project. Implement a production-grade solution for refactoring scenario 296.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-297",
+    "category": "Database Schema Design",
+    "language": "Rust",
+    "goal": "Task 297: Database Schema Design for a Rust project. Implement a production-grade solution for database schema design scenario 297.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-298",
+    "category": "API Design",
+    "language": "Go",
+    "goal": "Task 298: API Design for a Go project. Implement a production-grade solution for api design scenario 298.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-299",
+    "category": "Testing",
+    "language": "C++",
+    "goal": "Task 299: Testing for a C++ project. Implement a production-grade solution for testing scenario 299.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-300",
+    "category": "Algorithm Implementation",
+    "language": "Java",
+    "goal": "Task 300: Algorithm Implementation for a Java project. Implement a production-grade solution for algorithm implementation scenario 300.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-301",
+    "category": "System Design",
+    "language": "Python",
+    "goal": "Task 301: System Design for a Python project. Implement a production-grade solution for system design scenario 301.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-302",
+    "category": "Bug Fixing",
+    "language": "JavaScript",
+    "goal": "Task 302: Bug Fixing for a JavaScript project. Implement a production-grade solution for bug fixing scenario 302.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-303",
+    "category": "Optimization",
+    "language": "TypeScript",
+    "goal": "Task 303: Optimization for a TypeScript project. Implement a production-grade solution for optimization scenario 303.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-304",
+    "category": "Security Audit",
+    "language": "Rust",
+    "goal": "Task 304: Security Audit for a Rust project. Implement a production-grade solution for security audit scenario 304.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-305",
+    "category": "Documentation",
+    "language": "Go",
+    "goal": "Task 305: Documentation for a Go project. Implement a production-grade solution for documentation scenario 305.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-306",
+    "category": "Refactoring",
+    "language": "C++",
+    "goal": "Task 306: Refactoring for a C++ project. Implement a production-grade solution for refactoring scenario 306.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-307",
+    "category": "Database Schema Design",
+    "language": "Java",
+    "goal": "Task 307: Database Schema Design for a Java project. Implement a production-grade solution for database schema design scenario 307.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-308",
+    "category": "API Design",
+    "language": "Python",
+    "goal": "Task 308: API Design for a Python project. Implement a production-grade solution for api design scenario 308.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-309",
+    "category": "Testing",
+    "language": "JavaScript",
+    "goal": "Task 309: Testing for a JavaScript project. Implement a production-grade solution for testing scenario 309.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-310",
+    "category": "Algorithm Implementation",
+    "language": "TypeScript",
+    "goal": "Task 310: Algorithm Implementation for a TypeScript project. Implement a production-grade solution for algorithm implementation scenario 310.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-311",
+    "category": "System Design",
+    "language": "Rust",
+    "goal": "Task 311: System Design for a Rust project. Implement a production-grade solution for system design scenario 311.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-312",
+    "category": "Bug Fixing",
+    "language": "Go",
+    "goal": "Task 312: Bug Fixing for a Go project. Implement a production-grade solution for bug fixing scenario 312.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-313",
+    "category": "Optimization",
+    "language": "C++",
+    "goal": "Task 313: Optimization for a C++ project. Implement a production-grade solution for optimization scenario 313.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-314",
+    "category": "Security Audit",
+    "language": "Java",
+    "goal": "Task 314: Security Audit for a Java project. Implement a production-grade solution for security audit scenario 314.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-315",
+    "category": "Documentation",
+    "language": "Python",
+    "goal": "Task 315: Documentation for a Python project. Implement a production-grade solution for documentation scenario 315.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-316",
+    "category": "Refactoring",
+    "language": "JavaScript",
+    "goal": "Task 316: Refactoring for a JavaScript project. Implement a production-grade solution for refactoring scenario 316.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-317",
+    "category": "Database Schema Design",
+    "language": "TypeScript",
+    "goal": "Task 317: Database Schema Design for a TypeScript project. Implement a production-grade solution for database schema design scenario 317.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-318",
+    "category": "API Design",
+    "language": "Rust",
+    "goal": "Task 318: API Design for a Rust project. Implement a production-grade solution for api design scenario 318.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-319",
+    "category": "Testing",
+    "language": "Go",
+    "goal": "Task 319: Testing for a Go project. Implement a production-grade solution for testing scenario 319.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-320",
+    "category": "Algorithm Implementation",
+    "language": "C++",
+    "goal": "Task 320: Algorithm Implementation for a C++ project. Implement a production-grade solution for algorithm implementation scenario 320.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-321",
+    "category": "System Design",
+    "language": "Java",
+    "goal": "Task 321: System Design for a Java project. Implement a production-grade solution for system design scenario 321.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-322",
+    "category": "Bug Fixing",
+    "language": "Python",
+    "goal": "Task 322: Bug Fixing for a Python project. Implement a production-grade solution for bug fixing scenario 322.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-323",
+    "category": "Optimization",
+    "language": "JavaScript",
+    "goal": "Task 323: Optimization for a JavaScript project. Implement a production-grade solution for optimization scenario 323.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-324",
+    "category": "Security Audit",
+    "language": "TypeScript",
+    "goal": "Task 324: Security Audit for a TypeScript project. Implement a production-grade solution for security audit scenario 324.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-325",
+    "category": "Documentation",
+    "language": "Rust",
+    "goal": "Task 325: Documentation for a Rust project. Implement a production-grade solution for documentation scenario 325.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-326",
+    "category": "Refactoring",
+    "language": "Go",
+    "goal": "Task 326: Refactoring for a Go project. Implement a production-grade solution for refactoring scenario 326.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-327",
+    "category": "Database Schema Design",
+    "language": "C++",
+    "goal": "Task 327: Database Schema Design for a C++ project. Implement a production-grade solution for database schema design scenario 327.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-328",
+    "category": "API Design",
+    "language": "Java",
+    "goal": "Task 328: API Design for a Java project. Implement a production-grade solution for api design scenario 328.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-329",
+    "category": "Testing",
+    "language": "Python",
+    "goal": "Task 329: Testing for a Python project. Implement a production-grade solution for testing scenario 329.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-330",
+    "category": "Algorithm Implementation",
+    "language": "JavaScript",
+    "goal": "Task 330: Algorithm Implementation for a JavaScript project. Implement a production-grade solution for algorithm implementation scenario 330.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-331",
+    "category": "System Design",
+    "language": "TypeScript",
+    "goal": "Task 331: System Design for a TypeScript project. Implement a production-grade solution for system design scenario 331.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-332",
+    "category": "Bug Fixing",
+    "language": "Rust",
+    "goal": "Task 332: Bug Fixing for a Rust project. Implement a production-grade solution for bug fixing scenario 332.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-333",
+    "category": "Optimization",
+    "language": "Go",
+    "goal": "Task 333: Optimization for a Go project. Implement a production-grade solution for optimization scenario 333.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-334",
+    "category": "Security Audit",
+    "language": "C++",
+    "goal": "Task 334: Security Audit for a C++ project. Implement a production-grade solution for security audit scenario 334.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-335",
+    "category": "Documentation",
+    "language": "Java",
+    "goal": "Task 335: Documentation for a Java project. Implement a production-grade solution for documentation scenario 335.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-336",
+    "category": "Refactoring",
+    "language": "Python",
+    "goal": "Task 336: Refactoring for a Python project. Implement a production-grade solution for refactoring scenario 336.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-337",
+    "category": "Database Schema Design",
+    "language": "JavaScript",
+    "goal": "Task 337: Database Schema Design for a JavaScript project. Implement a production-grade solution for database schema design scenario 337.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-338",
+    "category": "API Design",
+    "language": "TypeScript",
+    "goal": "Task 338: API Design for a TypeScript project. Implement a production-grade solution for api design scenario 338.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-339",
+    "category": "Testing",
+    "language": "Rust",
+    "goal": "Task 339: Testing for a Rust project. Implement a production-grade solution for testing scenario 339.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-340",
+    "category": "Algorithm Implementation",
+    "language": "Go",
+    "goal": "Task 340: Algorithm Implementation for a Go project. Implement a production-grade solution for algorithm implementation scenario 340.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-341",
+    "category": "System Design",
+    "language": "C++",
+    "goal": "Task 341: System Design for a C++ project. Implement a production-grade solution for system design scenario 341.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-342",
+    "category": "Bug Fixing",
+    "language": "Java",
+    "goal": "Task 342: Bug Fixing for a Java project. Implement a production-grade solution for bug fixing scenario 342.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-343",
+    "category": "Optimization",
+    "language": "Python",
+    "goal": "Task 343: Optimization for a Python project. Implement a production-grade solution for optimization scenario 343.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-344",
+    "category": "Security Audit",
+    "language": "JavaScript",
+    "goal": "Task 344: Security Audit for a JavaScript project. Implement a production-grade solution for security audit scenario 344.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-345",
+    "category": "Documentation",
+    "language": "TypeScript",
+    "goal": "Task 345: Documentation for a TypeScript project. Implement a production-grade solution for documentation scenario 345.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-346",
+    "category": "Refactoring",
+    "language": "Rust",
+    "goal": "Task 346: Refactoring for a Rust project. Implement a production-grade solution for refactoring scenario 346.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-347",
+    "category": "Database Schema Design",
+    "language": "Go",
+    "goal": "Task 347: Database Schema Design for a Go project. Implement a production-grade solution for database schema design scenario 347.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-348",
+    "category": "API Design",
+    "language": "C++",
+    "goal": "Task 348: API Design for a C++ project. Implement a production-grade solution for api design scenario 348.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-349",
+    "category": "Testing",
+    "language": "Java",
+    "goal": "Task 349: Testing for a Java project. Implement a production-grade solution for testing scenario 349.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-350",
+    "category": "Algorithm Implementation",
+    "language": "Python",
+    "goal": "Task 350: Algorithm Implementation for a Python project. Implement a production-grade solution for algorithm implementation scenario 350.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-351",
+    "category": "System Design",
+    "language": "JavaScript",
+    "goal": "Task 351: System Design for a JavaScript project. Implement a production-grade solution for system design scenario 351.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-352",
+    "category": "Bug Fixing",
+    "language": "TypeScript",
+    "goal": "Task 352: Bug Fixing for a TypeScript project. Implement a production-grade solution for bug fixing scenario 352.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-353",
+    "category": "Optimization",
+    "language": "Rust",
+    "goal": "Task 353: Optimization for a Rust project. Implement a production-grade solution for optimization scenario 353.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-354",
+    "category": "Security Audit",
+    "language": "Go",
+    "goal": "Task 354: Security Audit for a Go project. Implement a production-grade solution for security audit scenario 354.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-355",
+    "category": "Documentation",
+    "language": "C++",
+    "goal": "Task 355: Documentation for a C++ project. Implement a production-grade solution for documentation scenario 355.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-356",
+    "category": "Refactoring",
+    "language": "Java",
+    "goal": "Task 356: Refactoring for a Java project. Implement a production-grade solution for refactoring scenario 356.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-357",
+    "category": "Database Schema Design",
+    "language": "Python",
+    "goal": "Task 357: Database Schema Design for a Python project. Implement a production-grade solution for database schema design scenario 357.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-358",
+    "category": "API Design",
+    "language": "JavaScript",
+    "goal": "Task 358: API Design for a JavaScript project. Implement a production-grade solution for api design scenario 358.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-359",
+    "category": "Testing",
+    "language": "TypeScript",
+    "goal": "Task 359: Testing for a TypeScript project. Implement a production-grade solution for testing scenario 359.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-360",
+    "category": "Algorithm Implementation",
+    "language": "Rust",
+    "goal": "Task 360: Algorithm Implementation for a Rust project. Implement a production-grade solution for algorithm implementation scenario 360.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-361",
+    "category": "System Design",
+    "language": "Go",
+    "goal": "Task 361: System Design for a Go project. Implement a production-grade solution for system design scenario 361.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-362",
+    "category": "Bug Fixing",
+    "language": "C++",
+    "goal": "Task 362: Bug Fixing for a C++ project. Implement a production-grade solution for bug fixing scenario 362.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-363",
+    "category": "Optimization",
+    "language": "Java",
+    "goal": "Task 363: Optimization for a Java project. Implement a production-grade solution for optimization scenario 363.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-364",
+    "category": "Security Audit",
+    "language": "Python",
+    "goal": "Task 364: Security Audit for a Python project. Implement a production-grade solution for security audit scenario 364.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-365",
+    "category": "Documentation",
+    "language": "JavaScript",
+    "goal": "Task 365: Documentation for a JavaScript project. Implement a production-grade solution for documentation scenario 365.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-366",
+    "category": "Refactoring",
+    "language": "TypeScript",
+    "goal": "Task 366: Refactoring for a TypeScript project. Implement a production-grade solution for refactoring scenario 366.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-367",
+    "category": "Database Schema Design",
+    "language": "Rust",
+    "goal": "Task 367: Database Schema Design for a Rust project. Implement a production-grade solution for database schema design scenario 367.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-368",
+    "category": "API Design",
+    "language": "Go",
+    "goal": "Task 368: API Design for a Go project. Implement a production-grade solution for api design scenario 368.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-369",
+    "category": "Testing",
+    "language": "C++",
+    "goal": "Task 369: Testing for a C++ project. Implement a production-grade solution for testing scenario 369.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-370",
+    "category": "Algorithm Implementation",
+    "language": "Java",
+    "goal": "Task 370: Algorithm Implementation for a Java project. Implement a production-grade solution for algorithm implementation scenario 370.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-371",
+    "category": "System Design",
+    "language": "Python",
+    "goal": "Task 371: System Design for a Python project. Implement a production-grade solution for system design scenario 371.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-372",
+    "category": "Bug Fixing",
+    "language": "JavaScript",
+    "goal": "Task 372: Bug Fixing for a JavaScript project. Implement a production-grade solution for bug fixing scenario 372.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-373",
+    "category": "Optimization",
+    "language": "TypeScript",
+    "goal": "Task 373: Optimization for a TypeScript project. Implement a production-grade solution for optimization scenario 373.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-374",
+    "category": "Security Audit",
+    "language": "Rust",
+    "goal": "Task 374: Security Audit for a Rust project. Implement a production-grade solution for security audit scenario 374.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-375",
+    "category": "Documentation",
+    "language": "Go",
+    "goal": "Task 375: Documentation for a Go project. Implement a production-grade solution for documentation scenario 375.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-376",
+    "category": "Refactoring",
+    "language": "C++",
+    "goal": "Task 376: Refactoring for a C++ project. Implement a production-grade solution for refactoring scenario 376.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-377",
+    "category": "Database Schema Design",
+    "language": "Java",
+    "goal": "Task 377: Database Schema Design for a Java project. Implement a production-grade solution for database schema design scenario 377.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-378",
+    "category": "API Design",
+    "language": "Python",
+    "goal": "Task 378: API Design for a Python project. Implement a production-grade solution for api design scenario 378.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-379",
+    "category": "Testing",
+    "language": "JavaScript",
+    "goal": "Task 379: Testing for a JavaScript project. Implement a production-grade solution for testing scenario 379.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-380",
+    "category": "Algorithm Implementation",
+    "language": "TypeScript",
+    "goal": "Task 380: Algorithm Implementation for a TypeScript project. Implement a production-grade solution for algorithm implementation scenario 380.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-381",
+    "category": "System Design",
+    "language": "Rust",
+    "goal": "Task 381: System Design for a Rust project. Implement a production-grade solution for system design scenario 381.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-382",
+    "category": "Bug Fixing",
+    "language": "Go",
+    "goal": "Task 382: Bug Fixing for a Go project. Implement a production-grade solution for bug fixing scenario 382.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-383",
+    "category": "Optimization",
+    "language": "C++",
+    "goal": "Task 383: Optimization for a C++ project. Implement a production-grade solution for optimization scenario 383.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-384",
+    "category": "Security Audit",
+    "language": "Java",
+    "goal": "Task 384: Security Audit for a Java project. Implement a production-grade solution for security audit scenario 384.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-385",
+    "category": "Documentation",
+    "language": "Python",
+    "goal": "Task 385: Documentation for a Python project. Implement a production-grade solution for documentation scenario 385.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-386",
+    "category": "Refactoring",
+    "language": "JavaScript",
+    "goal": "Task 386: Refactoring for a JavaScript project. Implement a production-grade solution for refactoring scenario 386.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-387",
+    "category": "Database Schema Design",
+    "language": "TypeScript",
+    "goal": "Task 387: Database Schema Design for a TypeScript project. Implement a production-grade solution for database schema design scenario 387.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-388",
+    "category": "API Design",
+    "language": "Rust",
+    "goal": "Task 388: API Design for a Rust project. Implement a production-grade solution for api design scenario 388.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-389",
+    "category": "Testing",
+    "language": "Go",
+    "goal": "Task 389: Testing for a Go project. Implement a production-grade solution for testing scenario 389.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-390",
+    "category": "Algorithm Implementation",
+    "language": "C++",
+    "goal": "Task 390: Algorithm Implementation for a C++ project. Implement a production-grade solution for algorithm implementation scenario 390.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-391",
+    "category": "System Design",
+    "language": "Java",
+    "goal": "Task 391: System Design for a Java project. Implement a production-grade solution for system design scenario 391.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-392",
+    "category": "Bug Fixing",
+    "language": "Python",
+    "goal": "Task 392: Bug Fixing for a Python project. Implement a production-grade solution for bug fixing scenario 392.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-393",
+    "category": "Optimization",
+    "language": "JavaScript",
+    "goal": "Task 393: Optimization for a JavaScript project. Implement a production-grade solution for optimization scenario 393.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-394",
+    "category": "Security Audit",
+    "language": "TypeScript",
+    "goal": "Task 394: Security Audit for a TypeScript project. Implement a production-grade solution for security audit scenario 394.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-395",
+    "category": "Documentation",
+    "language": "Rust",
+    "goal": "Task 395: Documentation for a Rust project. Implement a production-grade solution for documentation scenario 395.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-396",
+    "category": "Refactoring",
+    "language": "Go",
+    "goal": "Task 396: Refactoring for a Go project. Implement a production-grade solution for refactoring scenario 396.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-397",
+    "category": "Database Schema Design",
+    "language": "C++",
+    "goal": "Task 397: Database Schema Design for a C++ project. Implement a production-grade solution for database schema design scenario 397.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-398",
+    "category": "API Design",
+    "language": "Java",
+    "goal": "Task 398: API Design for a Java project. Implement a production-grade solution for api design scenario 398.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-399",
+    "category": "Testing",
+    "language": "Python",
+    "goal": "Task 399: Testing for a Python project. Implement a production-grade solution for testing scenario 399.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-400",
+    "category": "Algorithm Implementation",
+    "language": "JavaScript",
+    "goal": "Task 400: Algorithm Implementation for a JavaScript project. Implement a production-grade solution for algorithm implementation scenario 400.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-401",
+    "category": "System Design",
+    "language": "TypeScript",
+    "goal": "Task 401: System Design for a TypeScript project. Implement a production-grade solution for system design scenario 401.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-402",
+    "category": "Bug Fixing",
+    "language": "Rust",
+    "goal": "Task 402: Bug Fixing for a Rust project. Implement a production-grade solution for bug fixing scenario 402.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-403",
+    "category": "Optimization",
+    "language": "Go",
+    "goal": "Task 403: Optimization for a Go project. Implement a production-grade solution for optimization scenario 403.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-404",
+    "category": "Security Audit",
+    "language": "C++",
+    "goal": "Task 404: Security Audit for a C++ project. Implement a production-grade solution for security audit scenario 404.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-405",
+    "category": "Documentation",
+    "language": "Java",
+    "goal": "Task 405: Documentation for a Java project. Implement a production-grade solution for documentation scenario 405.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-406",
+    "category": "Refactoring",
+    "language": "Python",
+    "goal": "Task 406: Refactoring for a Python project. Implement a production-grade solution for refactoring scenario 406.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-407",
+    "category": "Database Schema Design",
+    "language": "JavaScript",
+    "goal": "Task 407: Database Schema Design for a JavaScript project. Implement a production-grade solution for database schema design scenario 407.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-408",
+    "category": "API Design",
+    "language": "TypeScript",
+    "goal": "Task 408: API Design for a TypeScript project. Implement a production-grade solution for api design scenario 408.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-409",
+    "category": "Testing",
+    "language": "Rust",
+    "goal": "Task 409: Testing for a Rust project. Implement a production-grade solution for testing scenario 409.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-410",
+    "category": "Algorithm Implementation",
+    "language": "Go",
+    "goal": "Task 410: Algorithm Implementation for a Go project. Implement a production-grade solution for algorithm implementation scenario 410.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-411",
+    "category": "System Design",
+    "language": "C++",
+    "goal": "Task 411: System Design for a C++ project. Implement a production-grade solution for system design scenario 411.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-412",
+    "category": "Bug Fixing",
+    "language": "Java",
+    "goal": "Task 412: Bug Fixing for a Java project. Implement a production-grade solution for bug fixing scenario 412.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-413",
+    "category": "Optimization",
+    "language": "Python",
+    "goal": "Task 413: Optimization for a Python project. Implement a production-grade solution for optimization scenario 413.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-414",
+    "category": "Security Audit",
+    "language": "JavaScript",
+    "goal": "Task 414: Security Audit for a JavaScript project. Implement a production-grade solution for security audit scenario 414.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-415",
+    "category": "Documentation",
+    "language": "TypeScript",
+    "goal": "Task 415: Documentation for a TypeScript project. Implement a production-grade solution for documentation scenario 415.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-416",
+    "category": "Refactoring",
+    "language": "Rust",
+    "goal": "Task 416: Refactoring for a Rust project. Implement a production-grade solution for refactoring scenario 416.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-417",
+    "category": "Database Schema Design",
+    "language": "Go",
+    "goal": "Task 417: Database Schema Design for a Go project. Implement a production-grade solution for database schema design scenario 417.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-418",
+    "category": "API Design",
+    "language": "C++",
+    "goal": "Task 418: API Design for a C++ project. Implement a production-grade solution for api design scenario 418.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-419",
+    "category": "Testing",
+    "language": "Java",
+    "goal": "Task 419: Testing for a Java project. Implement a production-grade solution for testing scenario 419.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-420",
+    "category": "Algorithm Implementation",
+    "language": "Python",
+    "goal": "Task 420: Algorithm Implementation for a Python project. Implement a production-grade solution for algorithm implementation scenario 420.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-421",
+    "category": "System Design",
+    "language": "JavaScript",
+    "goal": "Task 421: System Design for a JavaScript project. Implement a production-grade solution for system design scenario 421.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-422",
+    "category": "Bug Fixing",
+    "language": "TypeScript",
+    "goal": "Task 422: Bug Fixing for a TypeScript project. Implement a production-grade solution for bug fixing scenario 422.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-423",
+    "category": "Optimization",
+    "language": "Rust",
+    "goal": "Task 423: Optimization for a Rust project. Implement a production-grade solution for optimization scenario 423.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-424",
+    "category": "Security Audit",
+    "language": "Go",
+    "goal": "Task 424: Security Audit for a Go project. Implement a production-grade solution for security audit scenario 424.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-425",
+    "category": "Documentation",
+    "language": "C++",
+    "goal": "Task 425: Documentation for a C++ project. Implement a production-grade solution for documentation scenario 425.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-426",
+    "category": "Refactoring",
+    "language": "Java",
+    "goal": "Task 426: Refactoring for a Java project. Implement a production-grade solution for refactoring scenario 426.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-427",
+    "category": "Database Schema Design",
+    "language": "Python",
+    "goal": "Task 427: Database Schema Design for a Python project. Implement a production-grade solution for database schema design scenario 427.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-428",
+    "category": "API Design",
+    "language": "JavaScript",
+    "goal": "Task 428: API Design for a JavaScript project. Implement a production-grade solution for api design scenario 428.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-429",
+    "category": "Testing",
+    "language": "TypeScript",
+    "goal": "Task 429: Testing for a TypeScript project. Implement a production-grade solution for testing scenario 429.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-430",
+    "category": "Algorithm Implementation",
+    "language": "Rust",
+    "goal": "Task 430: Algorithm Implementation for a Rust project. Implement a production-grade solution for algorithm implementation scenario 430.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-431",
+    "category": "System Design",
+    "language": "Go",
+    "goal": "Task 431: System Design for a Go project. Implement a production-grade solution for system design scenario 431.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-432",
+    "category": "Bug Fixing",
+    "language": "C++",
+    "goal": "Task 432: Bug Fixing for a C++ project. Implement a production-grade solution for bug fixing scenario 432.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-433",
+    "category": "Optimization",
+    "language": "Java",
+    "goal": "Task 433: Optimization for a Java project. Implement a production-grade solution for optimization scenario 433.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-434",
+    "category": "Security Audit",
+    "language": "Python",
+    "goal": "Task 434: Security Audit for a Python project. Implement a production-grade solution for security audit scenario 434.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-435",
+    "category": "Documentation",
+    "language": "JavaScript",
+    "goal": "Task 435: Documentation for a JavaScript project. Implement a production-grade solution for documentation scenario 435.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-436",
+    "category": "Refactoring",
+    "language": "TypeScript",
+    "goal": "Task 436: Refactoring for a TypeScript project. Implement a production-grade solution for refactoring scenario 436.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-437",
+    "category": "Database Schema Design",
+    "language": "Rust",
+    "goal": "Task 437: Database Schema Design for a Rust project. Implement a production-grade solution for database schema design scenario 437.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-438",
+    "category": "API Design",
+    "language": "Go",
+    "goal": "Task 438: API Design for a Go project. Implement a production-grade solution for api design scenario 438.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-439",
+    "category": "Testing",
+    "language": "C++",
+    "goal": "Task 439: Testing for a C++ project. Implement a production-grade solution for testing scenario 439.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-440",
+    "category": "Algorithm Implementation",
+    "language": "Java",
+    "goal": "Task 440: Algorithm Implementation for a Java project. Implement a production-grade solution for algorithm implementation scenario 440.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-441",
+    "category": "System Design",
+    "language": "Python",
+    "goal": "Task 441: System Design for a Python project. Implement a production-grade solution for system design scenario 441.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-442",
+    "category": "Bug Fixing",
+    "language": "JavaScript",
+    "goal": "Task 442: Bug Fixing for a JavaScript project. Implement a production-grade solution for bug fixing scenario 442.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-443",
+    "category": "Optimization",
+    "language": "TypeScript",
+    "goal": "Task 443: Optimization for a TypeScript project. Implement a production-grade solution for optimization scenario 443.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-444",
+    "category": "Security Audit",
+    "language": "Rust",
+    "goal": "Task 444: Security Audit for a Rust project. Implement a production-grade solution for security audit scenario 444.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-445",
+    "category": "Documentation",
+    "language": "Go",
+    "goal": "Task 445: Documentation for a Go project. Implement a production-grade solution for documentation scenario 445.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-446",
+    "category": "Refactoring",
+    "language": "C++",
+    "goal": "Task 446: Refactoring for a C++ project. Implement a production-grade solution for refactoring scenario 446.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-447",
+    "category": "Database Schema Design",
+    "language": "Java",
+    "goal": "Task 447: Database Schema Design for a Java project. Implement a production-grade solution for database schema design scenario 447.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-448",
+    "category": "API Design",
+    "language": "Python",
+    "goal": "Task 448: API Design for a Python project. Implement a production-grade solution for api design scenario 448.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-449",
+    "category": "Testing",
+    "language": "JavaScript",
+    "goal": "Task 449: Testing for a JavaScript project. Implement a production-grade solution for testing scenario 449.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-450",
+    "category": "Algorithm Implementation",
+    "language": "TypeScript",
+    "goal": "Task 450: Algorithm Implementation for a TypeScript project. Implement a production-grade solution for algorithm implementation scenario 450.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-451",
+    "category": "System Design",
+    "language": "Rust",
+    "goal": "Task 451: System Design for a Rust project. Implement a production-grade solution for system design scenario 451.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-452",
+    "category": "Bug Fixing",
+    "language": "Go",
+    "goal": "Task 452: Bug Fixing for a Go project. Implement a production-grade solution for bug fixing scenario 452.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-453",
+    "category": "Optimization",
+    "language": "C++",
+    "goal": "Task 453: Optimization for a C++ project. Implement a production-grade solution for optimization scenario 453.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-454",
+    "category": "Security Audit",
+    "language": "Java",
+    "goal": "Task 454: Security Audit for a Java project. Implement a production-grade solution for security audit scenario 454.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-455",
+    "category": "Documentation",
+    "language": "Python",
+    "goal": "Task 455: Documentation for a Python project. Implement a production-grade solution for documentation scenario 455.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-456",
+    "category": "Refactoring",
+    "language": "JavaScript",
+    "goal": "Task 456: Refactoring for a JavaScript project. Implement a production-grade solution for refactoring scenario 456.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-457",
+    "category": "Database Schema Design",
+    "language": "TypeScript",
+    "goal": "Task 457: Database Schema Design for a TypeScript project. Implement a production-grade solution for database schema design scenario 457.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-458",
+    "category": "API Design",
+    "language": "Rust",
+    "goal": "Task 458: API Design for a Rust project. Implement a production-grade solution for api design scenario 458.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-459",
+    "category": "Testing",
+    "language": "Go",
+    "goal": "Task 459: Testing for a Go project. Implement a production-grade solution for testing scenario 459.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-460",
+    "category": "Algorithm Implementation",
+    "language": "C++",
+    "goal": "Task 460: Algorithm Implementation for a C++ project. Implement a production-grade solution for algorithm implementation scenario 460.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-461",
+    "category": "System Design",
+    "language": "Java",
+    "goal": "Task 461: System Design for a Java project. Implement a production-grade solution for system design scenario 461.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-462",
+    "category": "Bug Fixing",
+    "language": "Python",
+    "goal": "Task 462: Bug Fixing for a Python project. Implement a production-grade solution for bug fixing scenario 462.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-463",
+    "category": "Optimization",
+    "language": "JavaScript",
+    "goal": "Task 463: Optimization for a JavaScript project. Implement a production-grade solution for optimization scenario 463.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-464",
+    "category": "Security Audit",
+    "language": "TypeScript",
+    "goal": "Task 464: Security Audit for a TypeScript project. Implement a production-grade solution for security audit scenario 464.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-465",
+    "category": "Documentation",
+    "language": "Rust",
+    "goal": "Task 465: Documentation for a Rust project. Implement a production-grade solution for documentation scenario 465.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-466",
+    "category": "Refactoring",
+    "language": "Go",
+    "goal": "Task 466: Refactoring for a Go project. Implement a production-grade solution for refactoring scenario 466.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-467",
+    "category": "Database Schema Design",
+    "language": "C++",
+    "goal": "Task 467: Database Schema Design for a C++ project. Implement a production-grade solution for database schema design scenario 467.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-468",
+    "category": "API Design",
+    "language": "Java",
+    "goal": "Task 468: API Design for a Java project. Implement a production-grade solution for api design scenario 468.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-469",
+    "category": "Testing",
+    "language": "Python",
+    "goal": "Task 469: Testing for a Python project. Implement a production-grade solution for testing scenario 469.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-470",
+    "category": "Algorithm Implementation",
+    "language": "JavaScript",
+    "goal": "Task 470: Algorithm Implementation for a JavaScript project. Implement a production-grade solution for algorithm implementation scenario 470.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-471",
+    "category": "System Design",
+    "language": "TypeScript",
+    "goal": "Task 471: System Design for a TypeScript project. Implement a production-grade solution for system design scenario 471.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-472",
+    "category": "Bug Fixing",
+    "language": "Rust",
+    "goal": "Task 472: Bug Fixing for a Rust project. Implement a production-grade solution for bug fixing scenario 472.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-473",
+    "category": "Optimization",
+    "language": "Go",
+    "goal": "Task 473: Optimization for a Go project. Implement a production-grade solution for optimization scenario 473.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-474",
+    "category": "Security Audit",
+    "language": "C++",
+    "goal": "Task 474: Security Audit for a C++ project. Implement a production-grade solution for security audit scenario 474.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-475",
+    "category": "Documentation",
+    "language": "Java",
+    "goal": "Task 475: Documentation for a Java project. Implement a production-grade solution for documentation scenario 475.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-476",
+    "category": "Refactoring",
+    "language": "Python",
+    "goal": "Task 476: Refactoring for a Python project. Implement a production-grade solution for refactoring scenario 476.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-477",
+    "category": "Database Schema Design",
+    "language": "JavaScript",
+    "goal": "Task 477: Database Schema Design for a JavaScript project. Implement a production-grade solution for database schema design scenario 477.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-478",
+    "category": "API Design",
+    "language": "TypeScript",
+    "goal": "Task 478: API Design for a TypeScript project. Implement a production-grade solution for api design scenario 478.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-479",
+    "category": "Testing",
+    "language": "Rust",
+    "goal": "Task 479: Testing for a Rust project. Implement a production-grade solution for testing scenario 479.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-480",
+    "category": "Algorithm Implementation",
+    "language": "Go",
+    "goal": "Task 480: Algorithm Implementation for a Go project. Implement a production-grade solution for algorithm implementation scenario 480.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-481",
+    "category": "System Design",
+    "language": "C++",
+    "goal": "Task 481: System Design for a C++ project. Implement a production-grade solution for system design scenario 481.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-482",
+    "category": "Bug Fixing",
+    "language": "Java",
+    "goal": "Task 482: Bug Fixing for a Java project. Implement a production-grade solution for bug fixing scenario 482.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-483",
+    "category": "Optimization",
+    "language": "Python",
+    "goal": "Task 483: Optimization for a Python project. Implement a production-grade solution for optimization scenario 483.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-484",
+    "category": "Security Audit",
+    "language": "JavaScript",
+    "goal": "Task 484: Security Audit for a JavaScript project. Implement a production-grade solution for security audit scenario 484.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-485",
+    "category": "Documentation",
+    "language": "TypeScript",
+    "goal": "Task 485: Documentation for a TypeScript project. Implement a production-grade solution for documentation scenario 485.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-486",
+    "category": "Refactoring",
+    "language": "Rust",
+    "goal": "Task 486: Refactoring for a Rust project. Implement a production-grade solution for refactoring scenario 486.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-487",
+    "category": "Database Schema Design",
+    "language": "Go",
+    "goal": "Task 487: Database Schema Design for a Go project. Implement a production-grade solution for database schema design scenario 487.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-488",
+    "category": "API Design",
+    "language": "C++",
+    "goal": "Task 488: API Design for a C++ project. Implement a production-grade solution for api design scenario 488.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-489",
+    "category": "Testing",
+    "language": "Java",
+    "goal": "Task 489: Testing for a Java project. Implement a production-grade solution for testing scenario 489.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-490",
+    "category": "Algorithm Implementation",
+    "language": "Python",
+    "goal": "Task 490: Algorithm Implementation for a Python project. Implement a production-grade solution for algorithm implementation scenario 490.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-491",
+    "category": "System Design",
+    "language": "JavaScript",
+    "goal": "Task 491: System Design for a JavaScript project. Implement a production-grade solution for system design scenario 491.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-492",
+    "category": "Bug Fixing",
+    "language": "TypeScript",
+    "goal": "Task 492: Bug Fixing for a TypeScript project. Implement a production-grade solution for bug fixing scenario 492.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-493",
+    "category": "Optimization",
+    "language": "Rust",
+    "goal": "Task 493: Optimization for a Rust project. Implement a production-grade solution for optimization scenario 493.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-494",
+    "category": "Security Audit",
+    "language": "Go",
+    "goal": "Task 494: Security Audit for a Go project. Implement a production-grade solution for security audit scenario 494.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-495",
+    "category": "Documentation",
+    "language": "C++",
+    "goal": "Task 495: Documentation for a C++ project. Implement a production-grade solution for documentation scenario 495.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-496",
+    "category": "Refactoring",
+    "language": "Java",
+    "goal": "Task 496: Refactoring for a Java project. Implement a production-grade solution for refactoring scenario 496.",
+    "complexity": 2,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-497",
+    "category": "Database Schema Design",
+    "language": "Python",
+    "goal": "Task 497: Database Schema Design for a Python project. Implement a production-grade solution for database schema design scenario 497.",
+    "complexity": 3,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-498",
+    "category": "API Design",
+    "language": "JavaScript",
+    "goal": "Task 498: API Design for a JavaScript project. Implement a production-grade solution for api design scenario 498.",
+    "complexity": 4,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-499",
+    "category": "Testing",
+    "language": "TypeScript",
+    "goal": "Task 499: Testing for a TypeScript project. Implement a production-grade solution for testing scenario 499.",
+    "complexity": 5,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  },
+  {
+    "id": "bench-500",
+    "category": "Algorithm Implementation",
+    "language": "Rust",
+    "goal": "Task 500: Algorithm Implementation for a Rust project. Implement a production-grade solution for algorithm implementation scenario 500.",
+    "complexity": 1,
+    "expected_outcome": "Production-ready code with documentation and tests."
+  }
+]

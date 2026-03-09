@@ -1,0 +1,5 @@
+{
+  "name": "Autonomous Engineering Orchestrator",
+  "description": "A production-grade Autonomous Engineering Orchestration Framework featuring dynamic stratum decomposition, reputation-based agent scoring, and automated fault diagnostics for complex system design.",
+  "requestFramePermissions": []
+}
